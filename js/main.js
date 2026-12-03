@@ -20,14 +20,12 @@
   var form = document.getElementById("contact-form");
   if (form) {
     form.addEventListener("submit", function (e) {
-      var endpoint = form.getAttribute("data-endpoint");
-      if (endpoint && endpoint.indexOf("TODO") === -1) return;
       e.preventDefault();
       var name = (form.querySelector("[name=name]") || {}).value || "";
       var email = (form.querySelector("[name=email]") || {}).value || "";
       var company = (form.querySelector("[name=company]") || {}).value || "";
       var message = (form.querySelector("[name=message]") || {}).value || "";
-      var to = form.getAttribute("data-mailto") || "hello@gearcloudlabs.com";
+      var to = form.getAttribute("data-mailto") || "rob.chang@gearcloudlabs.com";
       var subject = encodeURIComponent("Gearcloud Labs inquiry from " + (name || "website"));
       var body = encodeURIComponent(
         "Name: " + name + "\nEmail: " + email + "\nCompany: " + company + "\n\n" + message
