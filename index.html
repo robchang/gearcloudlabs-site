@@ -1,177 +1,345 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gearcloud Labs — AI that customers actually use</title>
-  <meta name="description" content="Rob Chang’s studio. AI audits, scoped builds, and fractional CTO help for teams that want AI features customers actually use.">
-  <meta name="author" content="Rob Chang, Gearcloud Labs">
-  <link rel="canonical" href="https://gearcloudlabs.com/">
-  <meta name="robots" content="index,follow">
-  <meta name="theme-color" content="#faf8f4">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Gearcloud Labs">
-  <meta property="og:title" content="Gearcloud Labs — AI that customers actually use">
-  <meta property="og:description" content="Rob Chang’s studio. AI audits, scoped builds, and fractional CTO help for teams that want AI features customers actually use.">
-  <meta property="og:url" content="https://gearcloudlabs.com/">
-  <meta property="og:image" content="https://gearcloudlabs.com/assets/og-default.svg">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Gearcloud Labs — AI that customers actually use">
-  <meta name="twitter:description" content="Rob Chang’s studio. AI audits, scoped builds, and fractional CTO help for teams that want AI features customers actually use.">
-  <meta name="twitter:image" content="https://gearcloudlabs.com/assets/og-default.svg">
-  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./css/styles.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://gearcloudlabs.com/#org",
-      "name": "Gearcloud Labs",
-      "url": "https://gearcloudlabs.com",
-      "logo": "https://gearcloudlabs.com/favicon.svg",
-      "email": "rob.chang@gearcloudlabs.com",
-      "founder": { "@id": "https://gearcloudlabs.com/#rob" },
-      "sameAs": [
-        "https://github.com/robchang",
-        "https://www.linkedin.com/in/robchang1"
-      ],
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Los Altos",
-        "addressRegion": "CA",
-        "addressCountry": "US"
-      }
-    },
-    {
-      "@type": "Person",
-      "@id": "https://gearcloudlabs.com/#rob",
-      "name": "Rob Chang",
-      "jobTitle": "Founder & CTO",
-      "worksFor": { "@id": "https://gearcloudlabs.com/#org" },
-      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Stanford University" },
-      "sameAs": [
-        "https://www.linkedin.com/in/robchang1",
-        "https://github.com/robchang"
-      ]
-    },
-    {
-      "@type": "ProfessionalService",
-      "@id": "https://gearcloudlabs.com/#services",
-      "name": "Gearcloud Labs",
-      "url": "https://gearcloudlabs.com",
-      "provider": { "@id": "https://gearcloudlabs.com/#org" },
-      "areaServed": "US",
-      "serviceType": [
-        "AI Audit and Pilot",
-        "Scoped AI Build",
-        "Fractional CTO",
-        "Newsroom Caption Pipeline",
-        "Podcast Publishing Agent",
-        "Cloud Playout",
-        "Private Local AI Agent Kit"
-      ]
-    }
-  ]
-}
-</script>
-
-  <!-- TODO: privacy-friendly analytics (Plausible or GoatCounter). Example:
-  <script defer data-domain="gearcloudlabs.com" src="https://plausible.io/js/script.js"></script>
-  -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="description" content="We help businesses improve customer experiences, streamline operations and create new revenue opportunities. From concept to launch, we turn ideas into practical solutions."/>
+<link rel="icon" href="brand/favicon.ico" sizes="32x32"/>
+<link rel="icon" type="image/svg+xml" href="brand/favicon.svg"/>
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Gearcloud Labs — Better ways to do business"/>
+<meta property="og:description" content="We help businesses improve customer experiences, streamline operations and create new revenue opportunities. From concept to launch, we turn ideas into practical solutions."/>
+<meta property="og:image" content="https://robchang.github.io/gearcloudlabs-site/brand/og-image.png"/>
+<meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/>
+<meta property="og:url" content="https://gearcloudlabs.com/"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Gearcloud Labs — Better ways to do business"/>
+<meta name="twitter:description" content="We help businesses improve customer experiences, streamline operations and create new revenue opportunities. From concept to launch, we turn ideas into practical solutions."/>
+<meta name="twitter:image" content="https://robchang.github.io/gearcloudlabs-site/brand/og-image.png"/>
+<title>Gearcloud Labs — Better ways to do business</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--ground:#F4F3EF;--surface:#EAE8E2;--ink:#17191A;--muted:#555A5C;--accent:#FF5A1F;--live:#D92D27;--r:12px;--header:72px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--ground)}
+body{margin:0;font-family:'Space Grotesk',system-ui,sans-serif;font-size:17px;line-height:1.55;color:var(--ink);background:var(--ground);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+.dark :focus-visible{outline-color:#fff}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+@media(min-width:768px){.wrap{padding:0 40px}}
+.sec{padding:72px 0}
+@media(min-width:768px){.sec{padding:112px 0}}
+.band{background:var(--surface)}
+.dark{background:var(--ink);color:#F4F3EF}
+/* type: one family, five sizes */
+.display{font-weight:600;letter-spacing:-.035em;line-height:1.04;font-size:clamp(2.5rem,3.6vw,3.5rem);margin:0}
+.h2{font-weight:600;letter-spacing:-.03em;line-height:1.08;font-size:clamp(1.875rem,3vw,2.5rem);margin:0}
+.h3{font-weight:600;letter-spacing:-.02em;line-height:1.15;font-size:1.5rem;margin:0}
+.body{font-size:1.0625rem;line-height:1.55;margin:0;color:var(--muted)}
+.lede{font-size:1.1875rem;line-height:1.5;margin:0;color:var(--muted)}
+.small{font-size:.875rem;line-height:1.5;color:var(--muted);margin:0}
+.dark .body,.dark .lede,.dark .small{color:rgba(244,243,239,.72)}
+/* one filled button, one quiet style, one radius */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:var(--r);background:var(--accent);color:var(--ink);font:600 .9375rem/1 'Space Grotesk',sans-serif;text-decoration:none;border:0;cursor:pointer;transition:filter .15s}
+.btn:hover{filter:brightness(1.07)}
+.quiet{display:inline-flex;align-items:center;min-height:44px;font:500 .9375rem/1 'Space Grotesk',sans-serif;color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.quiet:hover{text-decoration-thickness:2px}
+.dark .quiet{color:#F4F3EF}
+.actions{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center}
+@media(max-width:767px){.actions .btn{width:100%}}
+/* header */
+.site-header{position:sticky;top:0;z-index:40;background:var(--ground);height:var(--header)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;height:var(--header)}
+.logo{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:1.25rem;letter-spacing:-.02em;text-decoration:none}
+.logo i{font-style:normal;opacity:.4}
+.nav{display:none;gap:8px;align-items:center}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;font-size:.9375rem;font-weight:500;color:var(--muted);text-decoration:none;border-radius:8px}
+.nav a:hover{color:var(--ink)}
+@media(min-width:768px){.nav{display:flex}.menu-btn{display:none!important}}
+.menu-btn{min-height:44px;min-width:44px;padding:0 16px;border:0;border-radius:var(--r);background:var(--surface);color:var(--ink);font:500 .9375rem 'Space Grotesk',sans-serif;cursor:pointer}
+#mobile-menu{display:none;position:fixed;inset:0;z-index:60;background:var(--ground);flex-direction:column;padding:0 20px 32px}
+#mobile-menu.open{display:flex}
+#mobile-menu .top{display:flex;align-items:center;justify-content:space-between;height:var(--header);flex:none}
+#mobile-menu nav{display:flex;flex-direction:column;margin-top:16px}
+#mobile-menu nav a{display:flex;align-items:center;min-height:64px;font-size:1.75rem;font-weight:600;letter-spacing:-.02em;text-decoration:none}
+#mobile-menu .btn{margin-top:auto;width:100%}
+body.menu-open{overflow:hidden}
+@media(min-width:768px){#mobile-menu,#mobile-menu.open{display:none}}
+/* hero */
+.hero{min-height:calc(100vh - var(--header));min-height:calc(100svh - var(--header));display:flex;flex-direction:column}
+.hero-main{flex:1;display:flex;align-items:center;padding-top:32px;padding-bottom:40px}
+.hero-grid{display:grid;gap:32px;grid-template-columns:minmax(0,1fr);width:100%;align-items:center}
+@media(min-width:900px){.hero-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px}}
+.hero-copy{display:flex;flex-direction:column;gap:20px;align-items:flex-start}
+@media(max-width:767px){.hero-copy{align-items:stretch}}
+.hero-copy .actions{margin-top:8px}
+.frame{display:block;position:relative;border-radius:var(--r);overflow:hidden;background:#0b0d0e}
+.frame img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.frame-cap{display:flex;align-items:center;gap:12px;margin-top:12px}
+.proof{padding-bottom:32px}
+.proof-inner{display:flex;flex-wrap:wrap;align-items:center;gap:16px 40px}
+.proof-label{font-size:.875rem;color:var(--muted);margin:0}
+.proof-logos{display:flex;flex-wrap:wrap;align-items:center;gap:16px 36px;list-style:none;margin:0;padding:0;flex:1}
+.proof-more{margin-left:auto}
+@media(max-width:767px){.proof-inner{flex-direction:column;align-items:flex-start;gap:16px}.proof-more{margin-left:0}.proof-logos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 16px;width:100%;flex:none}.proof-logos li{display:flex;align-items:center;min-height:44px}.logo-img{max-width:100%}}
+.logo-img{display:block;height:26px;width:auto;max-width:120px;object-fit:contain;filter:brightness(0);opacity:.72}
+.logo-img[alt="Cisco"]{height:32px}
+.logo-img[alt="Curio Collection by Hilton"]{height:44px;max-width:100px}
+.logo-img[alt="KQSL"]{height:38px}
+.logo-img.soft{filter:grayscale(1) contrast(1.3);opacity:.85}
+/* cards */
+.grid2{display:grid;gap:24px;grid-template-columns:minmax(0,1fr)}
+.grid3{display:grid;gap:24px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.grid2{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{display:flex;flex-direction:column;background:var(--surface);border-radius:var(--r);overflow:hidden}
+.band .card{background:var(--ground)}
+.card .media{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#fff}
+.card .media.contain{object-fit:contain}
+.card .ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;width:100%;aspect-ratio:16/9;background:#D8D5CD;color:var(--muted);text-align:center;padding:16px}
+.card .ph strong{font-weight:600;color:var(--ink)}
+.card-body{display:flex;flex-direction:column;gap:12px;padding:28px;flex:1}
+.card-body .actions{margin-top:auto;padding-top:12px}
+.card-head{display:flex;align-items:center;gap:12px}
+.badge-live{display:inline-flex;align-items:center;gap:8px;font-size:.8125rem;font-weight:600;color:var(--live);background:rgba(217,45,39,.1);padding:4px 10px;border-radius:999px;line-height:1.4}
+.live-dot{width:8px;height:8px;border-radius:50%;background:var(--live)}
+@media(prefers-reduced-motion:no-preference){.live-dot{animation:livepulse 1.6s ease-out infinite}@keyframes livepulse{0%{box-shadow:0 0 0 0 rgba(217,45,39,.55)}70%{box-shadow:0 0 0 7px rgba(217,45,39,0)}100%{box-shadow:0 0 0 0 rgba(217,45,39,0)}}}
+.sec-head{margin-bottom:40px;display:flex;flex-direction:column;gap:12px}
+.split{display:grid;gap:24px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.split{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:72px;align-items:start}}
+.stack{display:flex;flex-direction:column;gap:20px;align-items:flex-start}
+@media(max-width:767px){.stack{align-items:stretch}}
+/* footer */
+.foot{padding:48px 0 40px}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:24px 48px;justify-content:space-between}
+.foot a{text-decoration:none;color:rgba(244,243,239,.72)}
+.foot a:hover{color:#fff}
+.foot-links{display:flex;flex-wrap:wrap;gap:0 8px}
+.foot-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 8px;font-size:.875rem}
+/* clients page */
+.client-grid{list-style:none;margin:0;padding:0;display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:768px){.client-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}}
+@media(min-width:1100px){.client-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}}
+.client-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;min-height:168px;padding:24px 16px;background:var(--surface);border-radius:var(--r);text-align:center}
+.client-tile .logo-img{height:36px;max-width:150px}
+.client-tile .logo-img[alt="Cisco"]{height:44px}
+.client-tile .logo-img[alt="Curio Collection by Hilton"]{height:60px;max-width:120px}
+.client-tile .logo-img[alt="KQSL"]{height:44px}
+.client-tile .logo-img[alt="KOTR"]{height:56px}
+.wordmark{font-weight:600;font-size:1.125rem;letter-spacing:-.01em;opacity:.8;line-height:1.2}
+.product{display:grid;gap:28px;align-items:center;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.product{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px}}
+.product-copy{display:flex;flex-direction:column;gap:16px;align-items:flex-start}.product-copy .badge-live{align-self:flex-start}
+.product-solo{margin-top:56px;max-width:36rem;display:flex;flex-direction:column;gap:12px}
+.objectives{display:grid;gap:32px;grid-template-columns:minmax(0,1fr);margin:0 0 8px}
+@media(min-width:900px){.objectives{grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}}
+.objective{display:flex;flex-direction:column;gap:12px}
+.objective .h3{hyphens:none;-webkit-hyphens:none}
+.objective .body{max-width:36rem}
+.proof-line{font-size:.875rem;line-height:1.5;color:var(--muted);margin:4px 0 0;padding-left:12px;border-left:2px solid rgba(23,25,26,.16)}
+</style>
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to content</a>
+<div id="page-root">
 <header class="site-header">
-  <div class="wrap nav">
-    <a class="brand" href="./">Gearcloud Labs</a>
-    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">Menu</button>
-    <nav aria-label="Primary" id="nav-menu" class="nav-links-wrap">
-      <ul class="nav-links"><li><a href="./work/">Work</a></li><li><a href="./offers/">Services</a></li><li><a href="./insights/">Insights</a></li><li><a href="./about/">About</a></li><li><a href="./contact/">Contact</a></li></ul>
-    </nav>
-  </div>
+<div class="wrap">
+<a href="#top" id="nav-home-link" class="logo">GEARCLOUD<i>/</i>LABS</a>
+<nav class="nav" aria-label="Main">
+<a id="home-solutions-1" href="#work">Solutions</a>
+<a id="home-products-2" href="#products">Products</a>
+<a id="home-labs-3" href="#labs">Labs</a>
+<a id="home-clients-4" href="clients.html">Clients</a>
+<a id="home-about-5" href="#about">About</a>
+<a id="home-contact-6" href="#contact">Contact</a>
+</nav>
+<button aria-expanded="false" aria-controls="mobile-menu" class="menu-btn" id="mobile-menu-btn" onclick="toggleMenu()">Menu</button>
+</div>
 </header>
+<div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu">
+<div class="top"><a id="home-gearcloud-labs-7" href="#top" class="logo" onclick="toggleMenu()">GEARCLOUD<i>/</i>LABS</a><button class="menu-btn" id="mobile-menu-close" onclick="toggleMenu()" aria-label="Close menu">Close</button></div>
+<nav aria-label="Mobile">
+<a id="home-solutions-8" href="#work" onclick="toggleMenu()">Solutions</a>
+<a id="home-products-9" href="#products" onclick="toggleMenu()">Products</a>
+<a id="home-labs-10" href="#labs" onclick="toggleMenu()">Labs</a>
+<a id="home-clients-11" href="clients.html" onclick="toggleMenu()">Clients</a>
+<a id="home-about-12" href="#about" onclick="toggleMenu()">About</a>
+<a id="home-contact-13" href="#contact" onclick="toggleMenu()">Contact</a>
+</nav>
+<a id="home-let-s-talk-14" class="btn" href="mailto:rob.chang@gearcloudlabs.com">Let's talk</a>
+</div>
+<main id="top">
 
-<main id="main">
+<section class="hero">
+<div class="wrap hero-main">
+<div class="hero-grid">
+<div class="hero-copy">
+<h1 class="display" id="hero-h1">Better ways<br/>to do business.</h1>
+<p class="lede" id="hero-line">We help businesses improve customer experiences, streamline operations and create new revenue opportunities. From concept to launch, we turn ideas into practical solutions.</p>
+<div class="actions"><a class="btn" id="hero-cta" href="mailto:rob.chang@gearcloudlabs.com">Discuss your project</a><a class="quiet" id="hero-explore" href="#work">Explore our work</a></div>
+</div>
+<figure style="margin:0">
+<div class="frame" id="hero-frame"><img alt="Live broadcast powered by our Zizu platform: a weather map with current conditions and a forecast" height="720" src="assets/zizu-live-clean.jpg" width="1280"/></div>
+<figcaption class="frame-cap"><span class="badge-live"><span aria-hidden="true" class="live-dot"></span>Live</span><span class="small">Live broadcast powered by our Zizu platform</span></figcaption>
+</figure>
+</div>
+</div>
+<div class="wrap proof">
+<div class="proof-inner">
+<p class="proof-label">Gearcloud Labs clients</p>
+<ul class="proof-logos" id="home-client-list">
+<li><img alt="Delaware North" class="logo-img" src="assets/delaware-north.svg"/></li>
+<li><img alt="Cisco" class="logo-img" src="assets/cisco.svg"/></li>
+<li><img alt="Webex" class="logo-img" src="assets/webex.svg"/></li>
+<li><img alt="Nokia" class="logo-img" src="assets/nokia.svg"/></li>
+<li><img alt="Veritas" class="logo-img" src="assets/veritas.svg"/></li>
+<li><img alt="Curio Collection by Hilton" class="logo-img" src="assets/curio-hilton.png"/></li>
+</ul>
+<a class="quiet proof-more" href="clients.html" id="home-clients-link">All clients</a>
+</div>
+</div>
+</section>
 
-  <section class="hero">
-    <div class="wrap">
-      <h1>I help teams ship AI features and automations that customers actually use.</h1>
-      <div class="actions"><a class="btn" href="./contact/" data-utm-pass>Start a conversation</a>
-        <a class="quiet arrow" href="./offers/" data-utm-pass>Services and pricing</a></div>
-    </div>
-  </section>
-  <!-- Outreach links: add ?utm_source=linkedin&utm_medium=dm&utm_campaign=... ; CTAs keep UTM params. -->
-  <section class="section ">
-    <div class="wrap split">
-      <h2 class="label">What I do</h2>
-      <div class="body">
-        <ul class="lines">
-          <li>Two-week audits that end in a working pilot.<span>Not a slide deck.</span></li>
-          <li>Scoped builds that ship one AI feature to production.<span>With docs and a clean handoff.</span></li>
-          <li>Fractional CTO support for teams scaling AI.<span>Senior judgment without a full-time hire.</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
+<section id="work" class="sec">
+<div class="wrap">
+<div class="sec-head">
+<h2 class="h2">Client Solutions</h2>
+</div>
+<div class="objectives">
+<article class="objective" id="area-costs">
+<h3 class="h3">Reduce Operating Costs</h3>
+<p class="body">Automate repetitive tasks, eliminate unnecessary manual work and free employees to focus on higher-value activities.</p>
+<p class="proof-line">Client work: Captioning for Coast to Coast TV that gets names right for broadcast delivery.</p>
+</article>
+<article class="objective" id="area-audiences">
+<h3 class="h3">Reach New Audiences</h3>
+<p class="body">Create and distribute engaging content across television, digital and streaming platforms without the overhead of traditional production.</p>
+<p class="proof-line">Our Zizu platform runs live television channels today.</p>
+</article>
+<article class="objective" id="area-experiences">
+<h3 class="h3">Improve Customer Experiences</h3>
+<p class="body">Help customers find information, discover services and engage with your business through more responsive and personalized experiences.</p>
+<p class="proof-line">At Delaware North, we built bespoke digital signage for hotel events and marketing.</p>
+<p class="proof-line">We previously built a guest chatbot for Sea Crest Beach Resort on Cape Cod; that engagement is now retired.</p>
+</article>
+<article class="objective" id="area-products">
+<h3 class="h3">Bring New Products to Market</h3>
+<p class="body">Turn product ideas into working solutions, from initial concept through commercial deployment.</p>
+</article>
+<article class="objective" id="area-operations">
+<h3 class="h3">Modernize Business Operations</h3>
+<p class="body">Simplify existing systems, improve operational reliability and prepare your business for future growth.</p>
+<p class="proof-line">For CCMFG, an Azure cloud migration.</p>
+</article>
+</div>
+</div>
+</section>
 
-  <section class="section ">
-    <div class="wrap split">
-      <h2 class="label">Selected work</h2>
-      <div class="body">
-        <ul class="rows">
-          <li>
-            <h3><a href="https://github.com/mica-agent" rel="noopener">mica</a> <span class="tag">open source</span></h3>
-            <p>An agent-first canvas for coding agents, running on local and cloud models.</p>
-          </li>
-          <li>
-            <h3><a href="./work/newsroom-caption-pipeline.html">Newsroom caption pipeline</a></h3>
-            <p>Video in, broadcast-ready SRT/SCC captions out, with names spelled right.</p>
-          </li>
-          <li>
-            <h3><a href="https://github.com/robchang/tops20" rel="noopener">tops20</a> <span class="tag">open source</span></h3>
-            <p>A PDP-10 running TOPS-20 in the browser, built with agentic coding.</p>
-          </li>
-        </ul>
-        <p class="small" style="margin-top:1.75rem"><a class="quiet arrow" href="./work/">All work</a></p>
-      </div>
-    </div>
-  </section>
+<section class="sec" id="products">
+<div class="wrap">
+<div class="sec-head">
+<h2 class="h2">Our Products</h2>
+</div>
+<article class="product" id="prod-zizu">
+<div class="product-copy">
+<span class="badge-live"><span aria-hidden="true" class="live-dot"></span>Live</span><h3 class="h3">Zizu — Live Television &amp; Streaming</h3>
+<p class="body">Launch and operate your own live television channels without the complexity of traditional broadcast infrastructure.</p>
+</div>
+<div class="frame"><img alt="Live broadcast powered by our Zizu platform: an air quality map" height="720" loading="lazy" src="assets/zizu-live-aq-clean.jpg" width="1280" style="border-radius:var(--r)"/></div>
+</article>
+<article class="product-solo" id="prod-cappi">
+<h3 class="h3">Cappi — Intelligent Captioning</h3>
+<p class="body">Make your content more accessible while reducing the time spent correcting captioning errors.</p>
+</article>
+</div>
+</section>
 
-  <section class="section ">
-    <div class="wrap split">
-      <h2 class="label">About</h2>
-      <div class="body">
-        <p class="big">Gearcloud Labs is my studio. I&rsquo;m Rob Chang, founder and CTO.</p>
-        <p>Before this I was Head of Entertainment Applications at Amazon Smart Vehicles (Alexa Automotive), Director and Head of Applications at Arlo, and Director of Mobile Apps at Verizon. I studied electrical engineering at Stanford. I work from Los Altos, California, and with teams anywhere.</p>
-        <p><a class="quiet arrow" href="./about/">More about me</a></p>
-      </div>
-    </div>
-  </section>
+<section id="approach" class="sec">
+<div class="wrap">
+<div class="split">
+<h2 class="h2">From idea to real-world impact.</h2>
+<div class="stack">
+<p class="lede">We bring together business understanding, decades of product development experience and hands-on engineering expertise.</p>
+<p class="lede" style="color:var(--ink)">We don't just advise. We design, build, launch and operate.</p>
+</div>
+</div>
+</div>
+</section>
 
-  <section class="closing">
-    <div class="wrap split">
-      <p class="label">Next step</p>
-      <div class="body">
-        <h2>Have something you want to ship?</h2>
-        <p class="muted">Start with a 20-minute call. I&rsquo;ll get back to you personally.</p>
-        <div class="actions">
-          <a class="btn" href="./contact/" data-utm-pass>Schedule a call</a>
-          <a class="quiet" href="mailto:rob.chang@gearcloudlabs.com">rob.chang@gearcloudlabs.com</a>
-        </div>
-        <!-- Booking link placeholder: when ready, replace email link above with Cal.com or similar. -->
-      </div>
-    </div>
-  </section>
+<section id="labs" class="band sec">
+<div class="wrap">
+<div class="sec-head">
+<h2 class="h2">Research &amp; Innovation</h2>
+<p class="lede">We continually explore new ideas and develop capabilities that expand what is possible for our clients.</p>
+</div>
+<div class="grid2">
+<article class="card" id="labs-mica">
+<img alt="Mica canvas running the solar-system example: an agent chat, voice, markdown spec, GPU monitor, diagram and a 3D solar system card side by side" class="media" height="680" loading="lazy" src="assets/labs-mica.jpg" width="1280"/>
+<div class="card-body">
+<h3 class="h3">Mica</h3>
+<p class="body">Exploring how people can create working applications without traditional software development.</p>
+<div class="actions"><a class="quiet" href="https://github.com/mica-agent/mica" id="labs-mica-link">View on GitHub</a></div>
+</div>
+</article>
+<article class="card" id="labs-tops20">
+<img alt="TOPS-20 booted in the browser on an emulated VT100 terminal, showing the ready prompt" class="media" height="510" loading="lazy" src="assets/labs-tops20.jpg" width="980"/>
+<div class="card-body">
+<h3 class="h3">TOPS-20</h3>
+<p class="body">Bringing a historic computing environment to modern audiences through browser-based emulation.</p>
+<div class="actions"><a class="quiet" href="https://huggingface.co/spaces/robchang/tops20" id="labs-tops20-demo">Try it in your browser</a><a class="quiet" href="https://github.com/robchang/tops20" id="labs-tops20-src">Source</a></div>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<section id="about" class="sec">
+<div class="wrap">
+<div class="split">
+<div>
+<h2 class="h2">Rob Chang</h2>
+<p class="lede" style="color:var(--ink);margin-top:12px">Founder and CTO</p>
+</div>
+<p class="lede">Rob Chang brings decades of experience developing and launching products, building engineering organizations and solving complex business challenges. His career spans startups and global companies, including Amazon, Verizon and Arlo. He holds bachelor's and master's degrees in Electrical Engineering from Stanford University.</p>
+</div>
+</div>
+</section>
+
+<section id="contact" class="dark sec">
+<div class="wrap">
+<div class="split">
+<div><h2 class="h2">What's your<br/>next opportunity?</h2></div>
+<div class="stack">
+<p class="lede">Have a business challenge worth solving or an idea worth pursuing? Let's talk about how we can help.</p>
+<a class="btn" id="final-cta-email" href="mailto:rob.chang@gearcloudlabs.com">Let's talk</a>
+</div>
+</div>
+</div>
+</section>
 </main>
-
-<footer class="site-footer">
-  <div class="wrap footer-inner">
-    <p>Gearcloud Labs &middot; Los Altos, CA &middot; working remotely</p>
-    <ul class="footer-links"><li><a href="mailto:rob.chang@gearcloudlabs.com">rob.chang@gearcloudlabs.com</a></li> <li><a href="https://www.linkedin.com/in/robchang1" rel="noopener">LinkedIn</a></li> <li><a href="https://github.com/robchang" rel="noopener">GitHub</a></li> <li><a href="../privacy/">Privacy</a></li> <li><a href="../terms/">Terms</a></li></ul>
-  </div>
+<footer class="dark foot">
+<div class="wrap">
+<div style="display:flex;flex-direction:column;gap:4px">
+<span class="small">Gearcloud Labs · Based in Silicon Valley, California.</span>
+<a href="mailto:rob.chang@gearcloudlabs.com" id="footer-email" class="small" style="display:inline-flex;align-items:center;min-height:44px">rob.chang@gearcloudlabs.com</a>
+</div>
+<div class="foot-links">
+<a href="https://www.linkedin.com/in/robchang1" id="footer-linkedin">LinkedIn</a>
+<a href="https://github.com/robchang" id="footer-github">GitHub</a>
+<a href="clients.html" id="footer-clients">Clients</a>
+<a href="https://github.com/mica-agent/mica" id="footer-mica">mica</a>
+</div>
+</div>
 </footer>
-<script src="./js/main.js" defer></script>
+<script>
+function toggleMenu(){var m=document.getElementById('mobile-menu'),b=document.getElementById('mobile-menu-btn');var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');document.body.classList.toggle('menu-open',o);if(o){var c=document.getElementById('mobile-menu-close');if(c)c.focus();}else{b.focus();}}
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.getElementById('mobile-menu');if(m&&m.classList.contains('open'))toggleMenu();}});
+</script>
+</div>
 </body>
 </html>
